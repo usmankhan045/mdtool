@@ -41,8 +41,8 @@ const GUIDE = {
 
 const FACTS = [
   { value: '100%', label: 'of conversion runs in your browser' },
-  { value: '0', label: 'files uploaded, accounts or paywalls' },
-  { value: String(TOOLS.length), label: 'free tools, no usage limits' },
+  { value: '0', label: 'documents uploaded to MDTool servers' },
+  { value: String(TOOLS.length), label: 'free single-file tools' },
 ];
 
 const LIBRARIES = [

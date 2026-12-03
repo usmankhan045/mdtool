@@ -84,7 +84,7 @@ export default function Header() {
 
   const toolActive = pathname === '/tools' || TOOLS.some((t) => pathname === t.href);
   const linkClass = (active: boolean) =>
-    `rounded-full px-4 py-2 text-sm font-medium transition-colors ${
+    `rounded-full px-3 py-2 text-sm font-medium transition-colors ${
       active ? 'bg-zinc-100 text-zinc-900' : 'text-zinc-600 hover:bg-zinc-50 hover:text-zinc-900'
     }`;
 
@@ -147,6 +147,9 @@ export default function Header() {
                     </li>
                   ))}
                 </ul>
+                <Link href="/batch-plus" className="mt-2 flex items-center justify-between rounded-xl border border-blue-100 bg-blue-50 px-4 py-3 text-sm font-semibold text-blue-800 hover:bg-blue-100">
+                  <span>Batch+ <span className="ml-2 font-normal text-blue-700">Larger batches when you need them</span></span><span aria-hidden="true">→</span>
+                </Link>
               </div>
             </div>
 
@@ -162,6 +165,9 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-1">
+            <Link href="/batch-plus" className={`hidden items-center rounded-full border border-blue-200 bg-blue-50 px-3.5 py-2 text-sm font-semibold text-blue-700 transition-colors hover:border-blue-300 hover:bg-blue-100 xl:inline-flex ${pathname.startsWith('/batch-plus') ? 'ring-2 ring-blue-100' : ''}`}>
+              Batch+ <span aria-hidden="true" className="ml-1">↗</span>
+            </Link>
             <Link
               href="/tools"
               className={`hidden rounded-full bg-zinc-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-zinc-800 sm:inline-flex ${pressable}`}
@@ -208,7 +214,7 @@ export default function Header() {
             ))}
           </ul>
           <div className="mt-2 flex flex-wrap gap-1 border-t border-zinc-100 pt-2">
-            {[HOME, ...LINKS].map((link) => (
+            {[HOME, ...LINKS, { href: '/batch-plus', label: 'Batch+' }].map((link) => (
               <Link
                 key={link.href}
                 href={link.href}

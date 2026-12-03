@@ -266,6 +266,21 @@ export default function HomePage() {
           <p className="mt-2 text-gray-600">Eight tools for writing, converting, and organizing Markdown.</p>
         </div>
 
+        <div className="mb-8 overflow-hidden rounded-3xl border border-blue-200 bg-gradient-to-br from-blue-50 via-white to-sky-50 text-zinc-950 shadow-[0_18px_38px_-30px_rgba(37,99,235,0.35)]">
+          <div className="grid gap-6 p-6 sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-10">
+            <div>
+              <span className="inline-flex rounded-full border border-blue-200 bg-white px-3 py-1 text-xs font-bold uppercase tracking-widest text-blue-700">Batch+ · lifetime access</span>
+              <h2 className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">More files. One conversion flow.</h2>
+              <p className="mt-2 max-w-2xl text-sm leading-6 text-zinc-600 sm:text-base">Convert up to 100 files in a batch, depending on the format. Get a separate result for each file and download them together in one ZIP.</p>
+              <p className="mt-3 text-xs text-zinc-500">PDF batches support up to 30 files; other format and size limits apply.</p>
+            </div>
+            <div className="flex flex-col items-start gap-3 lg:items-end">
+              <p className="text-3xl font-bold tracking-tight">$19 <span className="text-sm font-normal text-zinc-600">one time</span></p>
+              <Link href="/batch-plus" className="inline-flex min-h-11 items-center justify-center rounded-full bg-blue-600 px-5 text-sm font-semibold text-white transition-colors hover:bg-blue-700">Explore Batch+ <span aria-hidden="true" className="ml-2">→</span></Link>
+            </div>
+          </div>
+        </div>
+
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {TOOLS.map((tool) => (
             <Link
@@ -307,6 +322,7 @@ export default function HomePage() {
             </Link>
           ))}
         </div>
+
       </section>
 
       {/* ── Why MDTool ─────────────────────────────────────── */}
@@ -319,7 +335,7 @@ export default function HomePage() {
             {[
               { icon: '🔒', title: 'Private by default', desc: 'Files never leave your device. Every conversion runs 100% client-side in your browser.' },
               { icon: '⚡', title: 'Instant results', desc: 'No server round-trips. Conversion happens in milliseconds: paste, convert, download.' },
-              { icon: '🆓', title: 'Free forever', desc: 'No paywalls, no watermarks, no signup. Open a tool and start converting right away.' },
+              { icon: '🆓', title: 'Free tools', desc: 'Convert individual files without watermarks or signup. Explore Batch+ for larger batches.' },
             ].map((item) => (
               <div key={item.title} className="rounded-2xl border border-gray-100 bg-gray-50 p-6">
                 <div className="mb-3 text-2xl">{item.icon}</div>

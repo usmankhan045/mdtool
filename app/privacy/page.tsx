@@ -33,7 +33,8 @@ export default function PrivacyPage() {
             MDTool&apos;s conversion tools (Markdown to PDF, Markdown to HTML, Markdown to Word, HTML to
             Markdown, Word to Markdown) run entirely in your browser. The text or file you paste or upload
             is processed locally on your device using JavaScript and is never uploaded to, or stored on, an
-            MDTool server. We have no record of, and no access to, the content you convert.
+            MDTool server. We have no record of, and no access to, the content you convert. In the single-file
+            PDF converter, images linked from remote websites may be fetched by your browser.
           </p>
 
           <h2>Information we do collect</h2>
@@ -55,6 +56,19 @@ export default function PrivacyPage() {
             </li>
           </ul>
 
+          <h2>Batch+ purchases</h2>
+          <p>
+            If you purchase Batch+, the checkout provider processes your payment and collects the information
+            needed to complete the transaction, such as your name, email address, billing details, and payment
+            information. MDTool does not receive or store your full card number. We may receive purchase and
+            transaction details needed to provide access, answer support requests, and prevent fraud. These
+            purchase details are separate from the documents you convert, which remain on your device.
+          </p>
+          <p>
+            Paddle acts as the merchant of record for purchases made through its checkout. Its handling of
+            payment and billing information is described in <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener noreferrer">Paddle&apos;s privacy policy</a>.
+          </p>
+
           <h2>Cookies</h2>
           <p>
             Cookies on MDTool come from the analytics and advertising providers above, not from MDTool
@@ -64,8 +78,9 @@ export default function PrivacyPage() {
 
           <h2>Third parties</h2>
           <p>
-            MDTool does not sell or share the limited data described above with anyone other than the
-            analytics and advertising providers (Google) needed to run those services.
+            MDTool does not sell your document content. The analytics and advertising providers described above
+            receive the information needed to provide those services. For a Batch+ purchase, Paddle processes
+            the checkout and billing information needed for the transaction.
           </p>
 
           <h2>Changes to this policy</h2>
