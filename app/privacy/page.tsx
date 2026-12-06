@@ -57,17 +57,7 @@ export default function PrivacyPage() {
           </ul>
 
           <h2>Batch+ purchases</h2>
-          <p>
-            If you purchase Batch+, the checkout provider processes your payment and collects the information
-            needed to complete the transaction, such as your name, email address, billing details, and payment
-            information. MDTool does not receive or store your full card number. We may receive purchase and
-            transaction details needed to provide access, answer support requests, and prevent fraud. These
-            purchase details are separate from the documents you convert, which remain on your device.
-          </p>
-          <p>
-            Paddle acts as the merchant of record for purchases made through its checkout. Its handling of
-            payment and billing information is described in <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener noreferrer">Paddle&apos;s privacy policy</a>.
-          </p>
+          <p>Batch+ payments are coming soon.</p>
 
           <h2>Cookies</h2>
           <p>
@@ -79,8 +69,7 @@ export default function PrivacyPage() {
           <h2>Third parties</h2>
           <p>
             MDTool does not sell your document content. The analytics and advertising providers described above
-            receive the information needed to provide those services. For a Batch+ purchase, Paddle processes
-            the checkout and billing information needed for the transaction.
+            receive the information needed to provide those services.
           </p>
 
           <h2>Changes to this policy</h2>

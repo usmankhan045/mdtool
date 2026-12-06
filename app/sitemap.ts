@@ -69,7 +69,6 @@ const STATIC_ROUTES: { route: string; files: string[] }[] = [
   { route: '/tools', files: ['app/tools/page.tsx'] },
   { route: '/batch-plus', files: ['app/batch-plus/page.tsx'] },
   { route: '/terms', files: ['app/terms/page.tsx'] },
-  { route: '/refund-policy', files: ['app/refund-policy/page.tsx'] },
   { route: '/markdown-guide', files: ['app/markdown-guide/page.tsx', 'lib/cheatsheet.ts'] },
   { route: '/markdown-to-pdf', files: ['app/markdown-to-pdf/page.tsx'] },
   { route: '/markdown-to-html', files: ['app/markdown-to-html/page.tsx'] },

@@ -27,8 +27,8 @@ const FAQS = [
     a: 'Email the MDTool maintainer from the contact page or open an issue in the public GitHub repository with a reproducible example that does not contain private document content.',
   },
   {
-    q: 'How do I get help with a Batch+ purchase?',
-    a: 'For conversion or access problems, contact MDTool using the email on our contact page. For a Paddle payment, receipt, or refund, use the support link on your Paddle receipt or visit paddle.net.',
+    q: 'When will Batch+ be available?',
+    a: 'Batch+ and checkout are coming soon.',
   },
 ];
 

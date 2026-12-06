@@ -32,9 +32,8 @@ const GUIDE_LINKS = [
 ];
 
 const BOTTOM_LINKS = [
-  { href: '/batch-plus', label: 'Batch+' },
+  { href: '/batch-plus', label: 'Batch+ · Coming soon' },
   { href: '/terms', label: 'Terms' },
-  { href: '/refund-policy', label: 'Refunds' },
   { href: '/about', label: 'About' },
   { href: '/changelog', label: 'Changelog' },
   { href: '/privacy', label: 'Privacy' },

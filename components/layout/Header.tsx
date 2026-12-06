@@ -148,7 +148,7 @@ export default function Header() {
                   ))}
                 </ul>
                 <Link href="/batch-plus" className="mt-2 flex items-center justify-between rounded-xl border border-blue-100 bg-blue-50 px-4 py-3 text-sm font-semibold text-blue-800 hover:bg-blue-100">
-                  <span>Batch+ <span className="ml-2 font-normal text-blue-700">Larger batches when you need them</span></span><span aria-hidden="true">→</span>
+                  <span>Batch+ <span className="ml-2 font-normal text-blue-700">Coming soon</span></span><span aria-hidden="true">→</span>
                 </Link>
               </div>
             </div>
@@ -166,7 +166,7 @@ export default function Header() {
 
           <div className="flex items-center gap-1">
             <Link href="/batch-plus" className={`hidden items-center rounded-full border border-blue-200 bg-blue-50 px-3.5 py-2 text-sm font-semibold text-blue-700 transition-colors hover:border-blue-300 hover:bg-blue-100 xl:inline-flex ${pathname.startsWith('/batch-plus') ? 'ring-2 ring-blue-100' : ''}`}>
-              Batch+ <span aria-hidden="true" className="ml-1">↗</span>
+              Batch+ · Coming soon
             </Link>
             <Link
               href="/tools"
@@ -214,7 +214,7 @@ export default function Header() {
             ))}
           </ul>
           <div className="mt-2 flex flex-wrap gap-1 border-t border-zinc-100 pt-2">
-            {[HOME, ...LINKS, { href: '/batch-plus', label: 'Batch+' }].map((link) => (
+            {[HOME, ...LINKS, { href: '/batch-plus', label: 'Batch+ · Coming soon' }].map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
