@@ -274,7 +274,7 @@ export default function HomePage() {
               <p className="mt-2 text-sm leading-6 text-zinc-600 sm:text-base">Convert larger batches and download the results in one ZIP.</p>
             </div>
             <div>
-              <Link href="/batch-plus" className="inline-flex min-h-11 items-center justify-center rounded-full bg-blue-600 px-5 text-sm font-semibold text-white transition-colors hover:bg-blue-700">About Batch+ <span aria-hidden="true" className="ml-2">→</span></Link>
+              <Link href="/pricing" className="inline-flex min-h-11 items-center justify-center rounded-full bg-blue-600 px-5 text-sm font-semibold text-white transition-colors hover:bg-blue-700">See Batch+ pricing <span aria-hidden="true" className="ml-2">→</span></Link>
             </div>
           </div>
         </div>

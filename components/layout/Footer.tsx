@@ -33,10 +33,12 @@ const GUIDE_LINKS = [
 
 const BOTTOM_LINKS = [
   { href: '/batch-plus', label: 'Batch+ · Coming soon' },
-  { href: '/terms', label: 'Terms' },
+  { href: '/pricing', label: 'Pricing' },
+  { href: '/terms', label: 'Terms of Service' },
+  { href: '/refund-policy', label: 'Refund Policy' },
   { href: '/about', label: 'About' },
   { href: '/changelog', label: 'Changelog' },
-  { href: '/privacy', label: 'Privacy' },
+  { href: '/privacy', label: 'Privacy Policy' },
   { href: '/support', label: 'Support' },
   { href: '/contact', label: 'Contact' },
 ];

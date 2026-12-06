@@ -13,7 +13,7 @@ export default function ComingSoonPage() {
         <p className="text-sm font-semibold text-blue-700">Batch+</p>
         <h1 className="mt-2 text-4xl font-bold tracking-tight">Coming soon</h1>
         <p className="mt-4 text-zinc-600">Larger document batches are coming soon.</p>
-        <Link href="/tools" className="mt-6 inline-flex font-semibold underline underline-offset-4">Browse free tools</Link>
+        <Link href="/pricing" className="mt-6 inline-flex font-semibold underline underline-offset-4">See pricing and features</Link>
       </div>
     </main>
   );

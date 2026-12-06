@@ -3,7 +3,7 @@ import StructuredData from '@/components/seo/StructuredData';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'How MDTool handles your data: your documents never leave your browser, what cookies are used for advertising and analytics, and your choices.',
+  description: 'How MDTool handles your data: local document conversion, analytics, advertising, support, and planned Batch+ payments.',
   alternates: {
     canonical: 'https://www.mdtool.dev/privacy',
   },
@@ -56,8 +56,12 @@ export default function PrivacyPage() {
             </li>
           </ul>
 
+          <h2>Support requests</h2>
+          <p>When you email us, we receive your email address and the information you include. We use it to respond, troubleshoot, or follow up on your request. Please avoid sending sensitive documents or card details.</p>
+
           <h2>Batch+ purchases</h2>
-          <p>Batch+ payments are coming soon.</p>
+          <p>Batch+ checkout is coming soon. When it launches, Paddle will handle checkout as merchant of record and collect the contact, billing, and payment details needed for the transaction. MDTool may receive your purchase email, transaction reference, and payment or refund status to provide access and support. Full card details are handled by Paddle.</p>
+          <p>See <a href="https://www.paddle.com/legal/privacy">Paddle’s Privacy Policy</a> for details about its handling of buyer information.</p>
 
           <h2>Cookies</h2>
           <p>
@@ -80,7 +84,7 @@ export default function PrivacyPage() {
 
           <h2>Contact</h2>
           <p>
-            Questions about this policy can be sent via the <a href="/contact">Contact</a> page.
+            For privacy questions or requests about your personal information, email <a href="mailto:info@mdtool.dev">info@mdtool.dev</a>. MDTool is operated by Muhammad Usman, trading as MD Tool.
           </p>
         </section>
       </main>
